@@ -35,13 +35,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-11-30T12:21:33Z",
-        "disabledUntil": "2026-12-02T12:21:33Z",
         "failuresAtDisable": 993,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-02T12:21:33Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-03T01:06:47Z",
+        "failuresAtRecheck": 1016
+      }
     },
     {
       "id": "allorigins-raw",
