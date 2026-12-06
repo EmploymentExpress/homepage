@@ -46,6 +46,7 @@ Each link below opens one static page for a single government vacancy or notice.
 ## Latest Central and All-India government jobs
 
 - [HAU All India: ADVERTISEMENT FOR ENGAGEMENT OF PROFESSOR OF PRACTICE](https://employmentexpress.github.io/homepage/share/job-212066652580362.html) — eligibility 8th/10th
+- [HAU All India: New Order regarding extension of the contract regarding engagement of part time workers and manpower in CCS HAU, Hisar](https://employmentexpress.github.io/homepage/share/job-119189656545033.html) — eligibility 8th/10th
 - [HAU All India: Advt 03/2026 Recruitment](https://employmentexpress.github.io/homepage/share/job-117863532176850.html) — 1 Posts; last date 14-12-2026; eligibility Graduate
 - [HAU All India: New Rescheduled interview Notice for SRF & YP-I College of Agriculture](https://employmentexpress.github.io/homepage/share/job-233563675746632.html) — eligibility 8th/10th
 - [HAU All India: New Selection criteria for recruitment of Associate Professor/equivalent & Professor/equiv. posts](https://employmentexpress.github.io/homepage/share/job-206789105275385.html) — eligibility 8th/10th
@@ -74,7 +75,6 @@ Each link below opens one static page for a single government vacancy or notice.
 - [UPSC All India: Recruitment Representation on Question Papers open_in_new](https://employmentexpress.github.io/homepage/share/job-113775007592215.html) — eligibility 8th/10th
 - [CSIR–National Aerospace Laboratories: 2026-11-23 6 Conduct of Competitive Written Examination for recruitment to the posts of Technician-1 under various post codes against CSIR-NAL Advt. No. 05/2025-reg — Conduct of Competitive](https://employmentexpress.github.io/homepage/share/job-80056876483812.html) — eligibility 8th/10th
 - [UPSC All India: Recruitment Representation on Question Papers](https://employmentexpress.github.io/homepage/share/job-42177988353673.html) — eligibility 8th/10th
-- [SBI All India: APPLY ONLINE (30.11.2026 TO 12.12.2026)](https://employmentexpress.github.io/homepage/share/job-242396926246366.html) — eligibility 8th/10th
 
 ## Admit cards and call letters
 
@@ -129,8 +129,11 @@ Each link below opens one static page for a single government vacancy or notice.
 
 - [HAU All India: New Admission Notice — COHS Diploma Course](https://employmentexpress.github.io/homepage/share/job-235696982805119.html) — eligibility Diploma/ITI
 - [HAU All India: New Admission Notice Pg Diploma in Quality Seed Production](https://employmentexpress.github.io/homepage/share/job-231874490389653.html) — eligibility Diploma/ITI
+- [HAU All India: New Online Admission 2026–27](https://employmentexpress.github.io/homepage/share/job-175704483158733.html) — eligibility 8th/10th
 - [HAU All India: New Admission Notice Ph.D. programme (JRF)](https://employmentexpress.github.io/homepage/share/job-152173958773699.html) — eligibility Graduate
+- [HAU All India: New Online Admission 2026-27](https://employmentexpress.github.io/homepage/share/job-145712692542344.html) — eligibility 8th/10th
 - [HAU All India: New Admission notice for bakery & confectionary course](https://employmentexpress.github.io/homepage/share/job-100277151007401.html) — eligibility 8th/10th
+- [HAU All India: New Admission Notice Cohs Diploma course](https://employmentexpress.github.io/homepage/share/job-4578510347640.html) — eligibility Diploma/ITI
 - [HAU All India: New Admission Notice COA Bawal](https://employmentexpress.github.io/homepage/share/job-147585123399655.html) — eligibility 8th/10th
 - [IIIT All India: General Instructions — Provisional Admission List of PhD/Postdoctoral Fellowship DSAI](https://employmentexpress.github.io/homepage/share/job-239905209337578.html) — eligibility Graduate
 - [IIIT All India: General Instructions — Provisional Admission List of PhD/Postdoctoral Fellowship CSE](https://employmentexpress.github.io/homepage/share/job-161476638673284.html) — eligibility Diploma/ITI
