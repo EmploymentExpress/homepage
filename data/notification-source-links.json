@@ -3262,7 +3262,8 @@
         "result"
       ],
       "addedBy": "discovery-official-website",
-      "addedAt": "2026-12-08T02:01:00Z"
+      "addedAt": "2026-12-08T02:01:00Z",
+      "sslFallback": true
     },
     {
       "url": "https://hpwwma.org.in/TenderNotice.aspx",
@@ -3370,7 +3371,8 @@
         "result"
       ],
       "addedBy": "discovery-official-website",
-      "addedAt": "2026-12-08T02:01:00Z"
+      "addedAt": "2026-12-08T02:01:00Z",
+      "sslFallback": true
     },
     {
       "url": "https://psc.wb.gov.in/",
