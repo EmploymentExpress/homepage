@@ -4,16 +4,7 @@
     {
       "id": "jina-reader",
       "template": "https://r.jina.ai/{url}",
-      "enabled": true,
-      "_aiHealth": {
-        "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-11-28T10:55:13Z",
-        "failuresAtDisable": 36,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-11-30T12:21:33Z",
-        "failuresAtRecheck": 26
-      }
+      "enabled": true
     },
     {
       "id": "cors-lol",
@@ -35,13 +26,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-12-09T15:31:47Z",
-        "disabledUntil": "2026-12-11T15:31:47Z",
         "failuresAtDisable": 1143,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-11T15:31:47Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-11T18:42:18Z",
+        "failuresAtRecheck": 1175
+      }
     },
     {
       "id": "allorigins-raw",
@@ -49,13 +40,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-12-09T15:31:47Z",
-        "disabledUntil": "2026-12-11T15:31:47Z",
         "failuresAtDisable": 903,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-11T15:31:47Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-11T18:42:18Z",
+        "failuresAtRecheck": 935
+      }
     },
     {
       "id": "codetabs",
@@ -63,13 +54,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-12-09T15:31:47Z",
-        "disabledUntil": "2026-12-11T15:31:47Z",
         "failuresAtDisable": 2261,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-11T15:31:47Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-11T18:42:18Z",
+        "failuresAtRecheck": 2293
+      }
     }
   ]
 }
