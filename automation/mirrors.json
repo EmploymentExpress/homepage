@@ -26,13 +26,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-12-09T15:31:47Z",
-        "failuresAtDisable": 1143,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-12-11T18:42:18Z",
-        "failuresAtRecheck": 1175
-      }
+        "phase": "disabled",
+        "disabledAt": "2026-12-14T17:59:58Z",
+        "disabledUntil": "2026-12-16T17:59:58Z",
+        "failuresAtDisable": 1220,
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
+      },
+      "disabledUntil": "2026-12-16T17:59:58Z"
     },
     {
       "id": "allorigins-raw",
@@ -40,13 +40,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-12-09T15:31:47Z",
-        "failuresAtDisable": 903,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-12-11T18:42:18Z",
-        "failuresAtRecheck": 935
-      }
+        "phase": "disabled",
+        "disabledAt": "2026-12-14T17:59:58Z",
+        "disabledUntil": "2026-12-16T17:59:58Z",
+        "failuresAtDisable": 980,
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
+      },
+      "disabledUntil": "2026-12-16T17:59:58Z"
     },
     {
       "id": "codetabs",
@@ -54,13 +54,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-12-09T15:31:47Z",
-        "failuresAtDisable": 2261,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-12-11T18:42:18Z",
-        "failuresAtRecheck": 2293
-      }
+        "phase": "disabled",
+        "disabledAt": "2026-12-14T17:59:58Z",
+        "disabledUntil": "2026-12-16T17:59:58Z",
+        "failuresAtDisable": 2338,
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
+      },
+      "disabledUntil": "2026-12-16T17:59:58Z"
     }
   ]
 }
