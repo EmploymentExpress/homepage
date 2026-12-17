@@ -12,13 +12,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-11-23T11:18:02Z",
-        "failuresAtDisable": 97,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-11-25T11:44:54Z",
-        "failuresAtRecheck": 136
-      }
+        "phase": "disabled",
+        "disabledAt": "2026-12-17T08:54:25Z",
+        "disabledUntil": "2026-12-19T08:54:25Z",
+        "failuresAtDisable": 208,
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
+      },
+      "disabledUntil": "2026-12-19T08:54:25Z"
     },
     {
       "id": "allorigins-get",
@@ -26,13 +26,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-12-14T17:59:58Z",
-        "disabledUntil": "2026-12-16T17:59:58Z",
         "failuresAtDisable": 1220,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-16T17:59:58Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-17T08:54:25Z",
+        "failuresAtRecheck": 1265
+      }
     },
     {
       "id": "allorigins-raw",
@@ -40,13 +40,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-12-14T17:59:58Z",
-        "disabledUntil": "2026-12-16T17:59:58Z",
         "failuresAtDisable": 980,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-16T17:59:58Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-17T08:54:25Z",
+        "failuresAtRecheck": 1025
+      }
     },
     {
       "id": "codetabs",
@@ -54,13 +54,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
+        "phase": "recheck",
         "disabledAt": "2026-12-14T17:59:58Z",
-        "disabledUntil": "2026-12-16T17:59:58Z",
         "failuresAtDisable": 2338,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
-      },
-      "disabledUntil": "2026-12-16T17:59:58Z"
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
+        "recheckSince": "2026-12-17T08:54:25Z",
+        "failuresAtRecheck": 2383
+      }
     }
   ]
 }
