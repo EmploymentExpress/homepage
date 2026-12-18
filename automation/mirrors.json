@@ -40,13 +40,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-12-14T17:59:58Z",
-        "failuresAtDisable": 980,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-12-17T08:54:25Z",
-        "failuresAtRecheck": 1025
-      }
+        "phase": "disabled",
+        "disabledAt": "2026-12-18T08:50:14Z",
+        "disabledUntil": "2026-12-20T08:50:14Z",
+        "failuresAtDisable": 1082,
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
+      },
+      "disabledUntil": "2026-12-20T08:50:14Z"
     },
     {
       "id": "codetabs",
@@ -54,13 +54,13 @@
       "enabled": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "recheck",
-        "disabledAt": "2026-12-14T17:59:58Z",
-        "failuresAtDisable": 2338,
-        "reason": "Repeated mirror transport failures; auto-recheck after cooldown",
-        "recheckSince": "2026-12-17T08:54:25Z",
-        "failuresAtRecheck": 2383
-      }
+        "phase": "disabled",
+        "disabledAt": "2026-12-18T08:50:14Z",
+        "disabledUntil": "2026-12-20T08:50:14Z",
+        "failuresAtDisable": 2439,
+        "reason": "Repeated mirror transport failures; auto-recheck after cooldown"
+      },
+      "disabledUntil": "2026-12-20T08:50:14Z"
     }
   ]
 }
