@@ -3118,7 +3118,8 @@
         "result"
       ],
       "addedBy": "discovery-official-website",
-      "addedAt": "2026-10-09T13:15:55Z"
+      "addedAt": "2026-10-09T13:15:55Z",
+      "sslFallback": true
     },
     {
       "url": "https://www.cpcl.co.in/company/people/careers/",
@@ -3353,7 +3354,8 @@
         "result"
       ],
       "addedBy": "discovery-official-website",
-      "addedAt": "2026-12-08T02:01:00Z"
+      "addedAt": "2026-12-08T02:01:00Z",
+      "sslFallback": true
     },
     {
       "url": "https://ccryn.gov.in/",
