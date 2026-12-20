@@ -101,6 +101,7 @@ Each link below opens one static page for a single government vacancy or notice.
 
 ## Results and answer keys
 
+- [CCRS All India: Result for the Post of Medical Laboratory Technologist - MLT held on 30-08-2026 - ADVT No.01 of 2026](https://employmentexpress.github.io/homepage/share/job-214633160328088.html) — eligibility 8th/10th
 - [SBI All India: CHIEF MANAGER (PRODUCT & RESEARCH - FOREX & RUPEE DERIVATIVES) - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://employmentexpress.github.io/homepage/share/job-121760471350080.html) — eligibility 8th/10th
 - [SBI All India: MANAGER (PRODUCT & RESEARCH ANALYST) - LIST OF CANDIDATES PROVISIONALLY SELECTED](https://employmentexpress.github.io/homepage/share/job-110220669150082.html) — eligibility 8th/10th
 - [IIIT All India: DWD_NTR_2026_JA.pdf IIIT DWD_NTR_2026_JA.pdf — List of Candidates Shortlisted/Provisionally Shortlisted/Not Shortlisted for the Posts of JE, PTI, JA and JT](https://employmentexpress.github.io/homepage/share/job-134591052240262.html) — eligibility 8th/10th
@@ -130,7 +131,6 @@ Each link below opens one static page for a single government vacancy or notice.
 - [IOB All India: Title 1. Recruitment of Specialist Officers (IT) in MMG Scale-II – List of Selected Candidates](https://employmentexpress.github.io/homepage/share/job-253212433382008.html) — eligibility Graduate
 - [IOB All India: (Content: English | Format: PDF | View/Download | Size: 181 KB) 8.1 List of Candidates Shortlisted for Further Selection Process](https://employmentexpress.github.io/homepage/share/job-188437756578663.html) — eligibility Graduate
 - [CCRS All India: Result for the Post of Medical Laboratory Technologist - MLT held on 30-08-2026 - ADVT No.01 of 2026](https://employmentexpress.github.io/homepage/share/job-187371671647555.html) — eligibility 8th/10th
-- [AIIMS Bathinda: 3) Notification: List of Eligible/ Ineligible Candidates for Various posts of CRE-5 (2026)](https://employmentexpress.github.io/homepage/share/job-183380869942644.html) — eligibility 8th/10th
 
 ## Admissions and courses
 
@@ -187,4 +187,4 @@ EMPLOYMENT EXPRESS publishes free job alerts on:
 - [EMPLOYMENT EXPRESS homepage](https://employmentexpress.github.io/homepage/): the live alert board.
 - Notices are verified on each authority's own website (for example sssb.punjab.gov.in, psssb.punjab.gov.in, highcourtchd.gov.in, aiimsbathinda.edu.in, pgimer.edu.in, cup.edu.in, ssc.gov.in) before publication.
 
-Last updated: 2026-12-19
+Last updated: 2026-12-20
