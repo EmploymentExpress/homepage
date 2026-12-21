@@ -3375,7 +3375,8 @@
         "37868dd00cfc225e2eba41e63d3770d9d35b8757c8498c44123ea8c3dbd9d522",
         "ce6bcd9ad4757a72ca28b2725e1e6b72ddadf0d074e8e6137d8a5bc83979cc55",
         "ecaa83589f9ca3d4aa55e3118e6ecef2b6734c6e1fb9a4bae8d8a4983c2f6ade",
-        "da458206fa79aaa4ea0cccfb9b623fbc9f3ca11bffe34ceefcaac02582eb0761"
+        "da458206fa79aaa4ea0cccfb9b623fbc9f3ca11bffe34ceefcaac02582eb0761",
+        "08ae1534f863a1c110bf7915caac62038fc4322eac81fd76efa2a70f7c3c58ee"
       ]
     },
     "custom-4499c65097cc": {
@@ -4187,7 +4188,8 @@
         "7dc576811878582a332dbe0b61dfbb57a75bda985d3ed511b9af976e20f061b1",
         "e290f8c6c45d85b56c641b655fc5bf067c1ae82f1dbe3536bbead6baebc5e4f3",
         "60fce80d0cc40b98ab3ac3381e079c19ef7d2d58d58a08ada153cbfc1cd726be",
-        "ded500fc95f7ed973f0b02f2ff30d667cc8abe1bba6becf83e8893c4e0e275e1"
+        "ded500fc95f7ed973f0b02f2ff30d667cc8abe1bba6becf83e8893c4e0e275e1",
+        "33e90ee4c10a3c6c9c4babb30e30c286acc1769086a57dd5c81ec17bca3404c3"
       ]
     },
     "punjab-police": {
@@ -5863,7 +5865,8 @@
         "bc0b4380969f3ad24f6080cb76b976e0ac88814735e085bf1589909a7ed2d9ae",
         "37df27aa4d7da25ba2b8415d257bbbb419caf0c344d5cdd3c92f5056e065c827",
         "e8cef5c1e7ec21ba2e487ec77bbb071cd9116e69c37a6b340bef83536f465af6",
-        "68eaaa36f88e509c621257a9e26ef18323fd281418ff204ca1e315caef4bcda0"
+        "68eaaa36f88e509c621257a9e26ef18323fd281418ff204ca1e315caef4bcda0",
+        "8549f7f51ab34f20be63db6705f6058f8da6be269d07267afef0daebe9ea4be5"
       ]
     },
     "custom-b3da80bfdd9a": {
@@ -14499,28 +14502,28 @@
       "consecutiveFailures": 0
     },
     "pmidc": {
-      "consecutiveFailures": 249,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 250,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "punjab-health": {
-      "consecutiveFailures": 249,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 250,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "chdsw": {
-      "consecutiveFailures": 249,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 250,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "pilbs": {
-      "consecutiveFailures": 249,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 250,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "punjab-sports": {
-      "consecutiveFailures": 249,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 250,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "tmc": {
@@ -14534,8 +14537,8 @@
     },
     "grau": {
       "lastSuccessAt": "2026-09-17T04:51:56Z",
-      "consecutiveFailures": 153,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 154,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "official listing answered HTTP 200 with no notice links"
     },
     "desgpc": {
@@ -14543,8 +14546,8 @@
       "consecutiveFailures": 0
     },
     "prsc": {
-      "consecutiveFailures": 249,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 250,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "chandigarh-administration-public-notices": {
@@ -14583,9 +14586,9 @@
     },
     "custom-a9fa10170a90": {
       "lastSuccessAt": "2026-12-17T22:06:27Z",
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "silentDead": true,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 405: Not Allowed"
     },
     "custom-4006d3b0101b": {
@@ -14634,9 +14637,9 @@
       "consecutiveFailures": 0
     },
     "punjab-haryana-high-court-staff": {
-      "consecutiveFailures": 132,
+      "consecutiveFailures": 133,
       "lastSuccessAt": "2026-10-15T17:00:15Z",
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "custom-d660335da32c": {
@@ -14674,8 +14677,8 @@
     },
     "pgimer": {
       "lastSuccessAt": "2026-09-04T18:26:52Z",
-      "consecutiveFailures": 201,
-      "lastFailureAt": "2026-12-20T17:21:35Z",
+      "consecutiveFailures": 202,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "official listing answered HTTP 200 with no notice links (direct and mirror)",
       "silentDead": true
     },
@@ -14689,26 +14692,26 @@
     },
     "aiims-bathinda-faculty": {
       "lastSuccessAt": "2026-09-10T06:32:50Z",
-      "consecutiveFailures": 13,
-      "lastFailureAt": "2026-12-20T17:21:35Z",
+      "consecutiveFailures": 14,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "aiims-bathinda-sr-jr": {
       "lastSuccessAt": "2026-09-10T06:32:50Z",
-      "consecutiveFailures": 13,
-      "lastFailureAt": "2026-12-20T17:21:35Z",
+      "consecutiveFailures": 14,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "aiims-bathinda-non-faculty": {
       "lastSuccessAt": "2026-09-10T06:32:50Z",
-      "consecutiveFailures": 13,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 14,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "aiims-bathinda-project": {
       "lastSuccessAt": "2026-09-10T06:32:50Z",
-      "consecutiveFailures": 13,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 14,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "linkingsky-punjab-jobs": {
@@ -14753,18 +14756,18 @@
       "silentDead": true
     },
     "custom-c69d86cd23b9": {
-      "consecutiveFailures": 185,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 186,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "custom-2b69a49239e9": {
-      "consecutiveFailures": 185,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 186,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "prtc": {
-      "consecutiveFailures": 175,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 176,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "custom-ef07d2b951bc": {
@@ -14772,8 +14775,8 @@
       "lastSuccessAt": "2026-10-29T13:00:44Z"
     },
     "custom-437e791ef952": {
-      "consecutiveFailures": 173,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 174,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-41217f21e5cf": {
@@ -14781,8 +14784,8 @@
       "consecutiveFailures": 0
     },
     "custom-1c2125c4c30d": {
-      "consecutiveFailures": 161,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 162,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "nvs": {
@@ -14791,13 +14794,13 @@
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "nvs-admission-updates": {
-      "consecutiveFailures": 159,
-      "lastFailureAt": "2026-12-20T17:21:35Z",
+      "consecutiveFailures": 160,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "ssc": {
-      "consecutiveFailures": 159,
-      "lastFailureAt": "2026-12-20T17:21:35Z",
+      "consecutiveFailures": 160,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "mirror fetch failed: HTTP Error 521: <none>"
     },
     "upsc": {
@@ -14805,8 +14808,8 @@
       "lastSuccessAt": "2026-12-18T05:21:02Z"
     },
     "custom-5b14f4463a7e": {
-      "consecutiveFailures": 159,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 160,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "[Errno 104] Connection reset by peer"
     },
     "indgovtjobs": {
@@ -14826,8 +14829,8 @@
       "consecutiveFailures": 0
     },
     "custom-a0521067d033": {
-      "consecutiveFailures": 157,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 158,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "custom-1016f39e8b3d": {
@@ -14835,20 +14838,20 @@
       "lastSuccessAt": "2026-09-30T05:32:06Z"
     },
     "custom-b006be5d23ac": {
-      "consecutiveFailures": 82,
+      "consecutiveFailures": 83,
       "lastSuccessAt": "2026-11-04T19:44:51Z",
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-756fab026729": {
       "lastSuccessAt": "2026-09-22T21:18:22Z",
-      "consecutiveFailures": 119,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 120,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 111] Connection refused>"
     },
     "custom-554ea6d161f7": {
-      "consecutiveFailures": 157,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 158,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     "custom-6d928cdd9125": {
@@ -14873,29 +14876,29 @@
       "consecutiveFailures": 0
     },
     "custom-8c27593ffa32": {
-      "consecutiveFailures": 156,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 157,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-7be419f6d3ca": {
-      "consecutiveFailures": 156,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 157,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-f10101879e33": {
-      "consecutiveFailures": 156,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 157,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-7255c2509510": {
-      "consecutiveFailures": 156,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 157,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "official listing answered HTTP 200 with no notice links"
     },
     "custom-677ff9ce6d24": {
       "lastSuccessAt": "2026-12-12T09:33:03Z",
-      "consecutiveFailures": 16,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 17,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-9a29c5bc0e17": {
@@ -14911,31 +14914,31 @@
       "consecutiveFailures": 0
     },
     "custom-6717bfaa8e69": {
-      "consecutiveFailures": 156,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 157,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-d789e2fe0d62": {
-      "consecutiveFailures": 155,
+      "consecutiveFailures": 156,
       "lastSuccessAt": "2026-09-27T16:57:39Z",
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-9aff539db76b": {
-      "consecutiveFailures": 155,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 156,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-ef2f40438d7a": {
       "lastSuccessAt": "2026-10-23T17:06:29Z",
-      "consecutiveFailures": 40,
+      "consecutiveFailures": 41,
       "silentDead": true,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-36fb4d353f47": {
-      "consecutiveFailures": 155,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 156,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-b40f5f76ef1d": {
@@ -14950,14 +14953,16 @@
       "lastError": "HTTP Error 404:"
     },
     "custom-8dd0b866a1d3": {
-      "consecutiveFailures": 51,
+      "consecutiveFailures": 52,
       "lastSuccessAt": "2026-11-19T20:35:55Z",
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-d06a65da666f": {
       "lastSuccessAt": "2026-10-28T05:41:17Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
+      "lastError": "HTTP Error 404: Not Found"
     },
     "custom-16ec1b5b779f": {
       "lastSuccessAt": "2026-12-18T12:43:13Z",
@@ -14968,8 +14973,8 @@
       "consecutiveFailures": 0
     },
     "custom-9f3edf97b31f": {
-      "consecutiveFailures": 155,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 156,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-dc6fd6246e3a": {
@@ -14977,8 +14982,8 @@
       "lastSuccessAt": "2026-11-11T06:17:01Z"
     },
     "custom-61f3f4d72610": {
-      "consecutiveFailures": 155,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 156,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-05958890a07c": {
@@ -14986,25 +14991,25 @@
       "lastSuccessAt": "2026-10-04T12:20:43Z"
     },
     "custom-2e313a3446ec": {
-      "consecutiveFailures": 155,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 156,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "custom-a60fc889756c": {
-      "consecutiveFailures": 67,
+      "consecutiveFailures": 68,
       "lastSuccessAt": "2026-11-05T06:44:54Z",
       "silentDead": true,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-577261eb9793": {
-      "consecutiveFailures": 154,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 155,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-950ab29fe775": {
-      "consecutiveFailures": 154,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 155,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-c81c9d8ddc7a": {
@@ -15021,13 +15026,13 @@
       "consecutiveFailures": 0
     },
     "custom-a55f9d3d253e": {
-      "consecutiveFailures": 153,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 154,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-4bf4be0bb68e": {
-      "consecutiveFailures": 105,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 106,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-c3ba91775703": {
@@ -15036,8 +15041,8 @@
       "lastError": "HTTP Error 404: Not Found"
     },
     "custom-322903e345da": {
-      "consecutiveFailures": 153,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 154,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-5a6963b1e443": {
@@ -15049,18 +15054,18 @@
       "consecutiveFailures": 0
     },
     "custom-4cc52f17375d": {
-      "consecutiveFailures": 153,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 154,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-44586c366838": {
-      "consecutiveFailures": 152,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 153,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-6c9211544fcd": {
-      "consecutiveFailures": 152,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 153,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-acf768f11865": {
@@ -15085,8 +15090,8 @@
       "lastSuccessAt": "2026-11-05T06:44:54Z"
     },
     "custom-64a91fc6b654": {
-      "consecutiveFailures": 150,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 151,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-b0962bfa5503": {
@@ -15102,8 +15107,8 @@
       "consecutiveFailures": 0
     },
     "custom-36340325c611": {
-      "consecutiveFailures": 149,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 150,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-398be32815f3": {
@@ -15116,8 +15121,8 @@
     },
     "custom-8f09491c3acd": {
       "lastSuccessAt": "2026-10-16T11:23:29Z",
-      "consecutiveFailures": 63,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 64,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-7762e85346f1": {
@@ -15125,8 +15130,8 @@
       "consecutiveFailures": 0
     },
     "custom-4d43138c9c09": {
-      "consecutiveFailures": 147,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 148,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-a82e2518d47e": {
@@ -15142,15 +15147,13 @@
       "consecutiveFailures": 0
     },
     "custom-ffdf451fcf55": {
-      "consecutiveFailures": 144,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 145,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-99a7d9d82bc2": {
-      "consecutiveFailures": 1,
-      "lastSuccessAt": "2026-12-20T04:58:43Z",
-      "lastFailureAt": "2026-12-20T21:36:59Z",
-      "lastError": "official listing answered HTTP 200 with no notice links"
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-12-21T05:39:23Z"
     },
     "custom-e6005d7e44b9": {
       "lastSuccessAt": "2026-10-25T04:40:34Z",
@@ -15169,8 +15172,8 @@
       "consecutiveFailures": 0
     },
     "custom-6aa581c0054b": {
-      "consecutiveFailures": 141,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 142,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Found"
     },
     "custom-7ec53985ab66": {
@@ -15178,8 +15181,8 @@
       "consecutiveFailures": 0
     },
     "custom-78d11cab2647": {
-      "consecutiveFailures": 140,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 141,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "custom-e7d50a2c2caf": {
@@ -15187,8 +15190,8 @@
       "consecutiveFailures": 0
     },
     "custom-9b9dd7237940": {
-      "consecutiveFailures": 140,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 141,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-7a1583c5d69f": {
@@ -15196,13 +15199,13 @@
       "lastSuccessAt": "2026-10-27T12:10:37Z"
     },
     "custom-e676dd16cfa5": {
-      "consecutiveFailures": 140,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 141,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "[Errno 104] Connection reset by peer"
     },
     "custom-106092d473e9": {
-      "consecutiveFailures": 140,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 141,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 111] Connection refused>"
     },
     "custom-de40f5f21bb7": {
@@ -15219,8 +15222,8 @@
       "consecutiveFailures": 0
     },
     "custom-ea47f2a4f8e2": {
-      "consecutiveFailures": 138,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 139,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno -2] Name or service not known>"
     },
     "custom-29d14b3dbda8": {
@@ -15232,8 +15235,8 @@
       "consecutiveFailures": 0
     },
     "custom-d5d787c6615f": {
-      "consecutiveFailures": 137,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 138,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "HTTP Error 403: Forbidden"
     },
     "custom-83acac9acc98": {
@@ -15245,13 +15248,13 @@
       "consecutiveFailures": 0
     },
     "custom-fe0019fdb44c": {
-      "consecutiveFailures": 137,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 138,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-6b0f4a555084": {
-      "consecutiveFailures": 137,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 138,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno -2] Name or service not known>"
     },
     "custom-cd28e7cd141b": {
@@ -15259,8 +15262,8 @@
       "consecutiveFailures": 0
     },
     "custom-d75263552da6": {
-      "consecutiveFailures": 137,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 138,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-39d408f05b93": {
@@ -15276,20 +15279,20 @@
       "consecutiveFailures": 0
     },
     "custom-c7a0d3859560": {
-      "consecutiveFailures": 136,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 137,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "custom-865797a34a95": {
-      "consecutiveFailures": 136,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 137,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-c8d56ed6d55b": {
-      "consecutiveFailures": 103,
+      "consecutiveFailures": 104,
       "lastSuccessAt": "2026-10-26T04:46:06Z",
-      "lastFailureAt": "2026-12-20T21:36:59Z",
-      "lastError": "<urlopen error timed out>"
+      "lastFailureAt": "2026-12-21T05:39:23Z",
+      "lastError": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     "custom-7f155bd45e72": {
       "lastSuccessAt": "2026-12-20T12:13:45Z",
@@ -15304,8 +15307,8 @@
       "lastSuccessAt": "2026-10-24T20:48:50Z"
     },
     "custom-e0a5ec97d149": {
-      "consecutiveFailures": 135,
-      "lastFailureAt": "2026-12-20T21:36:59Z",
+      "consecutiveFailures": 136,
+      "lastFailureAt": "2026-12-21T05:39:23Z",
       "lastError": "<urlopen error timed out>"
     },
     "custom-192bb01e0d0a": {
@@ -15441,18 +15444,18 @@
   },
   "mirrorHealth": {
     "https://api.allorigins.win/raw?url={quoted}": {
-      "consecutiveFailures": 70,
+      "consecutiveFailures": 84,
       "lastSuccessAt": "2026-12-19T17:38:30.594551Z",
-      "lastFailureAt": "2026-12-20T22:46:58.178584Z"
+      "lastFailureAt": "2026-12-21T06:11:34.415664Z"
     },
     "https://r.jina.ai/{url}": {
-      "consecutiveFailures": 3,
-      "lastSuccessAt": "2026-12-20T21:54:45.435512Z",
-      "lastFailureAt": "2026-12-20T22:46:58.178584Z"
+      "consecutiveFailures": 1,
+      "lastSuccessAt": "2026-12-21T06:09:50.139743Z",
+      "lastFailureAt": "2026-12-21T06:11:34.415664Z"
     },
     "https://api.codetabs.com/v1/proxy/?quest={quoted}": {
-      "consecutiveFailures": 2575,
-      "lastFailureAt": "2026-12-20T22:46:58.178584Z"
+      "consecutiveFailures": 2589,
+      "lastFailureAt": "2026-12-21T06:11:34.415664Z"
     },
     "https://corsproxy.io/?url={quoted}": {
       "consecutiveFailures": 694,
@@ -15467,20 +15470,20 @@
       "lastFailureAt": "2026-10-04T07:03:31.470286Z"
     },
     "https://api.allorigins.win/get?url={quoted}": {
-      "consecutiveFailures": 158,
+      "consecutiveFailures": 172,
       "lastSuccessAt": "2026-12-17T22:54:40.964320Z",
-      "lastFailureAt": "2026-12-20T22:46:58.178584Z"
+      "lastFailureAt": "2026-12-21T06:11:34.415664Z"
     },
     "https://api.cors.lol/?url={quoted}": {
-      "consecutiveFailures": 402,
+      "consecutiveFailures": 416,
       "lastSuccessAt": "2026-12-05T08:28:05.764244Z",
-      "lastFailureAt": "2026-12-20T22:46:58.178584Z"
+      "lastFailureAt": "2026-12-21T06:11:34.415664Z"
     }
   },
   "detailFetchHealth": {
     "cdnbbsr.s3waas.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T18:29:28.301021Z"
+      "lastSuccessAt": "2026-12-21T05:43:06.620954Z"
     },
     "aiimsbathinda.edu.in": {
       "consecutiveFailures": 0,
@@ -15495,26 +15498,26 @@
       "lastSuccessAt": "2026-09-11T18:33:34.867197Z"
     },
     "pau.edu": {
-      "consecutiveFailures": 3,
-      "lastSuccessAt": "2026-12-19T21:51:38.906103Z",
-      "lastFailureAt": "2026-12-20T05:48:59.493047Z"
+      "consecutiveFailures": 1,
+      "lastSuccessAt": "2026-12-21T05:53:59.402069Z",
+      "lastFailureAt": "2026-12-21T05:54:29.471860Z"
     },
     "www.indiapost.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:18:01.653062Z"
+      "lastSuccessAt": "2026-12-21T06:32:55.524786Z"
     },
     "www.ibps.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:54:49.265601Z"
+      "lastSuccessAt": "2026-12-21T06:09:51.932264Z"
     },
     "ibpsreg.ibps.in": {
       "consecutiveFailures": 1,
-      "lastSuccessAt": "2026-12-20T21:54:50.836271Z",
-      "lastFailureAt": "2026-12-20T21:58:05.297846Z"
+      "lastSuccessAt": "2026-12-21T06:09:53.517338Z",
+      "lastFailureAt": "2026-12-21T06:13:22.043100Z"
     },
     "www.nal.res.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:04:55.790716Z"
+      "lastSuccessAt": "2026-12-21T06:19:38.981728Z"
     },
     "www.sainikschoolamaravathinagar.edu.in": {
       "consecutiveFailures": 0,
@@ -15526,11 +15529,11 @@
     },
     "sbi.bank.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:58:14.339183Z"
+      "lastSuccessAt": "2026-12-21T06:13:31.252716Z"
     },
     "uco.bank.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:58:51.771534Z"
+      "lastSuccessAt": "2026-12-21T06:14:07.162607Z"
     },
     "apps.ucoonline.bank.in": {
       "consecutiveFailures": 0,
@@ -15538,7 +15541,7 @@
     },
     "sahitya-akademi.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:59:08.006671Z"
+      "lastSuccessAt": "2026-12-21T06:14:24.862874Z"
     },
     "cup.edu.in": {
       "consecutiveFailures": 0,
@@ -15554,11 +15557,11 @@
     },
     "rampur.nic.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:57:30.718635Z"
+      "lastSuccessAt": "2026-12-21T06:12:45.611587Z"
     },
     "bfuhs.ggsmch.org": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:51:42.267580Z"
+      "lastSuccessAt": "2026-12-21T06:06:31.959606Z"
     },
     "desgpc.org": {
       "consecutiveFailures": 0,
@@ -15566,7 +15569,7 @@
     },
     "www.gadvasu.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:54:55.992065Z"
+      "lastSuccessAt": "2026-12-21T06:10:02.840762Z"
     },
     "gadvasu.in": {
       "consecutiveFailures": 0,
@@ -15578,7 +15581,7 @@
     },
     "recruitment.sbi.bank.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:58:16.777299Z"
+      "lastSuccessAt": "2026-12-21T06:13:33.991775Z"
     },
     "chris.iob.bank.in:4441": {
       "consecutiveFailures": 0,
@@ -15598,7 +15601,7 @@
     },
     "www.ngri.res.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:24:38.916768Z"
+      "lastSuccessAt": "2026-12-21T06:39:26.676242Z"
     },
     "ibpsonline.ibps.in": {
       "consecutiveFailures": 0,
@@ -15610,7 +15613,7 @@
     },
     "nests.tribal.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:15:21.653211Z"
+      "lastSuccessAt": "2026-12-21T06:30:13.488733Z"
     },
     "bfuhs.ac.in": {
       "consecutiveFailures": 8,
@@ -15623,7 +15626,7 @@
     },
     "www.maitreyi.ac.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:20:08.279688Z"
+      "lastSuccessAt": "2026-12-21T06:35:04.805228Z"
     },
     "ssghorakhal.org": {
       "consecutiveFailures": 0,
@@ -15631,7 +15634,7 @@
     },
     "rrcjaipur.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:22:07.228630Z"
+      "lastSuccessAt": "2026-12-21T06:37:05.320389Z"
     },
     "www.canarabank.bank.in": {
       "consecutiveFailures": 1,
@@ -15643,7 +15646,7 @@
     },
     "cdn.digialm.com": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:27:21.109088Z"
+      "lastSuccessAt": "2026-12-21T06:42:23.982637Z"
     },
     "bfuhsonline.ggsmch.org": {
       "consecutiveFailures": 10,
@@ -15659,11 +15662,11 @@
     },
     "uppbpb.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:42:47.126010Z"
+      "lastSuccessAt": "2026-12-21T06:39:50.074983Z"
     },
     "www.sssc.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T05:10:24.710172Z"
+      "lastSuccessAt": "2026-12-21T06:39:28.535783Z"
     },
     "echs.sourceinfosys.com": {
       "consecutiveFailures": 0,
@@ -15671,7 +15674,7 @@
     },
     "iiitdwd.ac.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:30:57.377286Z"
+      "lastSuccessAt": "2026-12-21T06:45:38.905154Z"
     },
     "www.gims.ac.in": {
       "consecutiveFailures": 0,
@@ -15679,11 +15682,11 @@
     },
     "jkssb.nic.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:27:02.259886Z"
+      "lastSuccessAt": "2026-12-21T06:42:00.011205Z"
     },
     "www.aiimsmangalagiri.edu.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:28:38.185367Z"
+      "lastSuccessAt": "2026-12-21T06:43:44.942626Z"
     },
     "www.iitj.ac.in": {
       "consecutiveFailures": 0,
@@ -15704,11 +15707,11 @@
     },
     "nidmp.ac.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:23:05.211735Z"
+      "lastSuccessAt": "2026-12-21T06:38:03.488844Z"
     },
     "ccrs.ayush.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:26:11.090977Z"
+      "lastSuccessAt": "2026-12-21T06:41:02.229256Z"
     },
     "vvgnli.gov.in": {
       "consecutiveFailures": 0,
@@ -15724,7 +15727,7 @@
     },
     "onlineappl.ucoonline.bank.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:58:54.854946Z"
+      "lastSuccessAt": "2026-12-21T06:14:10.412235Z"
     },
     "sssc.gov.in": {
       "consecutiveFailures": 0,
@@ -15748,7 +15751,7 @@
     },
     "www.cup.edu.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:53:43.586050Z"
+      "lastSuccessAt": "2026-12-21T06:08:56.616903Z"
     },
     "naturopathyday.in": {
       "consecutiveFailures": 0,
@@ -15756,7 +15759,7 @@
     },
     "dsssb.delhi.gov.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T22:27:30.691605Z"
+      "lastSuccessAt": "2026-12-21T06:42:32.647132Z"
     },
     "sssb.punjab.gov.in": {
       "consecutiveFailures": 10,
@@ -15813,23 +15816,23 @@
     },
     "upsconline.nic.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T18:29:15.593226Z"
+      "lastSuccessAt": "2026-12-21T05:42:56.897580Z"
     },
     "ccshau.blob.core.windows.net": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:57:48.143164Z"
+      "lastSuccessAt": "2026-12-21T06:13:05.403398Z"
     },
     "www.hau.ac.in": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-20T21:57:55.762412Z"
+      "lastSuccessAt": "2026-12-21T06:13:13.956785Z"
     },
     "admissions.hau.ac.in": {
       "consecutiveFailures": 0,
       "lastSuccessAt": "2026-12-07T08:11:20.118941Z"
     },
     "admitcards.iroams.com": {
-      "consecutiveFailures": 10,
-      "lastFailureAt": "2026-12-20T05:05:36.316146Z"
+      "consecutiveFailures": 11,
+      "lastFailureAt": "2026-12-21T06:36:56.770474Z"
     },
     "nsktu.ac.in": {
       "consecutiveFailures": 0,
@@ -15840,15 +15843,15 @@
       "lastSuccessAt": "2026-12-14T15:05:25.461420Z"
     },
     "www.upsc.gov.in": {
-      "consecutiveFailures": 6,
-      "lastFailureAt": "2026-12-20T05:11:53.228362Z"
+      "consecutiveFailures": 7,
+      "lastFailureAt": "2026-12-21T06:40:56.287443Z"
     }
   },
-  "nextSourceIndex": 8,
+  "nextSourceIndex": 189,
   "runBudget": {
     "exhausted": true,
     "budgetSeconds": 4200,
-    "checkedSources": 202,
-    "skippedSources": 15
+    "checkedSources": 181,
+    "skippedSources": 36
   }
 }
