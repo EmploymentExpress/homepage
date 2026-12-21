@@ -12,6 +12,7 @@ Each link below opens one static page for a single government vacancy or notice.
 
 ## Latest Punjab government jobs
 
+- [GADVASU Ludhiana: Walk in interview for the post of Data Enumerators on contract basis, Directorate of Extension Education, Guru Angad Dev Veterinary & Animal Sciences University](https://employmentexpress.github.io/homepage/share/job-238261700672524.html) — eligibility Diploma/ITI
 - [GADVASU Ludhiana: Vacancy Notice for the one post of Project Associate-I on contract basis, Dean, College of Animal Biotechnology, Guru Angad Dev Veterinary & Animal Sciences Univ](https://employmentexpress.github.io/homepage/share/job-263200352597081.html) — eligibility Diploma/ITI
 - [GADVASU Ludhiana: Vacancy Notice for the one post of Feed Technician on contract, Head, Department of Animal Nutrition, COVS, Guru Angad Dev Veterinary & Animal Sciences Universit](https://employmentexpress.github.io/homepage/share/job-40428552777473.html) — eligibility Diploma/ITI
 - [PAU Ludhiana: Post of Research Fellow (Last date for submission of application 31-12-2026 and appear selection committee for interview on 05-01-2027 at 03.00 PM) - RRS Bathinda](https://employmentexpress.github.io/homepage/share/job-73242973683724.html) — last date 31-12-2026; eligibility 8th/10th
@@ -40,7 +41,6 @@ Each link below opens one static page for a single government vacancy or notice.
 - [PAU Ludhiana: Rescheduling of Interview for the post of Lab Helper (Now to be held on 15.12.2026 at 10.30. AM) - College of Basic Sciences & Humanities](https://employmentexpress.github.io/homepage/share/job-197781650226627.html) — eligibility Graduate
 - [PSPCL Punjab: Advertisement for the post of Director (Finance) in PSPCL](https://employmentexpress.github.io/homepage/share/job-245984320049669.html) — eligibility 8th/10th
 - [PSPCL Punjab: Advertisement for the post of Director/Generation in PSPCL](https://employmentexpress.github.io/homepage/share/job-90443698102280.html) — eligibility 8th/10th
-- [GADVASU Ludhiana: Corrigendum Notice for one post of Project Associate-I (DST-22), Director, Center For One Health, Guru Angad Dev Veterinary & Animal Sciences University, Ludhian](https://employmentexpress.github.io/homepage/share/job-102753201269719.html) — eligibility Diploma/ITI
 
 ## Latest Central and All-India government jobs
 
@@ -186,4 +186,4 @@ EMPLOYMENT EXPRESS publishes free job alerts on:
 - [EMPLOYMENT EXPRESS homepage](https://employmentexpress.github.io/homepage/): the live alert board.
 - Notices are verified on each authority's own website (for example sssb.punjab.gov.in, psssb.punjab.gov.in, highcourtchd.gov.in, aiimsbathinda.edu.in, pgimer.edu.in, cup.edu.in, ssc.gov.in) before publication.
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
