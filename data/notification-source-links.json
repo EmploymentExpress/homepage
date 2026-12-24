@@ -1407,12 +1407,12 @@
       "sslFallback": true,
       "_aiHealth": {
         "managedBy": "ai-health-monitor",
-        "phase": "disabled",
-        "quarantined": true,
+        "phase": "recheck",
         "disabledAt": "2026-12-17T08:54:25Z",
-        "disabledUntil": "2026-12-24T08:54:25Z",
         "failuresAtDisable": 35,
-        "reason": "Five consecutive source failures ending in a direct HTTP 404/410; the updater skips this source until the quarantine expires, then rechecks it"
+        "reason": "Five consecutive source failures ending in a direct HTTP 404/410; the updater skips this source until the quarantine expires, then rechecks it",
+        "recheckSince": "2026-12-24T09:24:33Z",
+        "failuresAtRecheck": 35
       },
       "enabled": true
     },
