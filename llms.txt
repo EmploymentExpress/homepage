@@ -56,7 +56,7 @@ Each link below opens one static page for a single government vacancy or notice.
 - [JKSSB All India: Advertisement for UT/Divisional/District Cadre posts belonging to various Department(s), Jammu & Kashmir vide Advertisement Notification No. 13 of 2026 Dated: 24.12.2026](https://employmentexpress.github.io/homepage/share/job-83469507970103.html) — last date 03-02-2027; eligibility Graduate
 - [BCECEB All India: Corrigendum Regaring Examination for the post of Assistant Manager/Assistant Account officer/Accountant/Quality Controller and Lower Division Clerk in Bihar State Food & Civil](https://employmentexpress.github.io/homepage/share/job-66848260081944.html) — eligibility 8th/10th
 - [NESTS All India: (Appendix–IV) FORM OF CERTIFICATE TO BE SUBMITTED BY EX-SERVICEMEN FOR SEEKING AGE RELAXATION, APPOINTMENT AGAINST VACANCIES RESERVED FOR EX-SERVICEMAN](https://employmentexpress.github.io/homepage/share/job-27074392796826.html) — eligibility Graduate
-- [UPSC All India: Apply Now for Advertisement No. - 16 - 2026 (opens in new tab) Apply Now open_in_new](https://employmentexpress.github.io/homepage/share/job-4684962080434.html) — eligibility 8th/10th
+- [UPSC All India: Apply Now for Advertisement No. - 15 - 2026 (opens in new tab) Apply Now open_in_new](https://employmentexpress.github.io/homepage/share/job-4684962080434.html) — eligibility 8th/10th
 - [JKSSB All India: Instructions for submission of application forms for the advertised (288) posts in Home Department vide Advertisement Notification No. 05 of 2026 dated: 06.07.2026](https://employmentexpress.github.io/homepage/share/job-278439555969422.html) — eligibility 8th/10th
 - [IBPS All India: Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI](https://employmentexpress.github.io/homepage/share/job-276440065885894.html) — eligibility 8th/10th
 - [IBPS All India: RCF Recruitment of Various Posts Registration From 19-Dec-26](https://employmentexpress.github.io/homepage/share/job-270316399468816.html) — last date 17-01-2027; eligibility Graduate
@@ -103,6 +103,7 @@ Each link below opens one static page for a single government vacancy or notice.
 ## Results and answer keys
 
 - [SSSC All India: Haryana Steno Results](https://employmentexpress.github.io/homepage/share/job-188478697351850.html) — eligibility 8th/10th
+- [CCRS All India: Result for the Post of Medical Laboratory Technologist - MLT held on 30-08-2026 - ADVT No.01 of 2026](https://employmentexpress.github.io/homepage/share/job-175579434979414.html) — eligibility 8th/10th
 - [SSSC All India: Punjab Steno Results](https://employmentexpress.github.io/homepage/share/job-28669223198853.html) — eligibility 8th/10th
 - [SBI All India: DEPUTY MANAGER - AI SPECIALISTS : LIST OF CANDIDATES PROVISIONALLY SELECTED](https://employmentexpress.github.io/homepage/share/job-247107939114317.html) — eligibility 8th/10th
 - [CCRS All India: Result for the Post of Medical Laboratory Technologist - MLT held on 30-08-2026 - ADVT No.01 of 2026](https://employmentexpress.github.io/homepage/share/job-202773652916958.html) — eligibility 8th/10th
@@ -131,7 +132,6 @@ Each link below opens one static page for a single government vacancy or notice.
 - [DSSSB All India: NOTICE No. 1680 :- Release of One Tier (General) Exam marks and shortlisting of candidates for Skill test for the post of Stenographer, Grade-l under Post Code 17/26 in DPCC. Download](https://employmentexpress.github.io/homepage/share/job-28696634116056.html) — eligibility Graduate
 - [RRC All India: List of eligible and ineligible candidates who had applied against sports quota open advertisment (notification No.-03/2026) vacancies under Ajmer Division. In case of any quer](https://employmentexpress.github.io/homepage/share/job-21732871964362.html) — eligibility 8th/10th
 - [DSSSB All India: View Notice : Display of Draft Answer Keys for online computer based examination for various examinations. Date: 18-12-2026](https://employmentexpress.github.io/homepage/share/job-15948520228246.html) — eligibility 8th/10th
-- [JKSSB All India: Provisional Answer Key for the OMR Based Written Examination for the post of Constable (Armed/IRP/SDRF), Home Department, held on 20.12.2026](https://employmentexpress.github.io/homepage/share/job-234708033437862.html) — eligibility Graduate
 
 ## Admissions and courses
 
@@ -180,4 +180,4 @@ EMPLOYMENT EXPRESS publishes free job alerts on:
 - [EMPLOYMENT EXPRESS homepage](https://employmentexpress.github.io/homepage/): the live alert board.
 - Notices are verified on each authority's own website (for example sssb.punjab.gov.in, psssb.punjab.gov.in, highcourtchd.gov.in, aiimsbathinda.edu.in, pgimer.edu.in, cup.edu.in, ssc.gov.in) before publication.
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
