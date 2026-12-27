@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:46:49Z",
+  "updatedAt": "2026-12-27T13:14:46Z",
   "jobs": [
     {
       "id": 146013697317136,
@@ -1497,8 +1497,8 @@
       "location": "Ludhiana, Punjab",
       "applyMode": "Online / As Notified",
       "alertType": "recruitment",
-      "badge": "NEW JOB ALERT",
-      "badgeColor": "bg-red-600",
+      "badge": "JOB NOTICE",
+      "badgeColor": "bg-blue-600",
       "type": "punjab",
       "categorySlug": "punjab-jobs",
       "advtNo": "See Official Notice",
