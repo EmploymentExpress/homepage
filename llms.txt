@@ -78,6 +78,7 @@ Each link below opens one static page for a single government vacancy or notice.
 
 ## Admit cards and call letters
 
+- [National Institute of Design Madhya Pradesh: Schedule of Written Examination and Skill Test for the post of Warden/Caretaker (Female)](https://employmentexpress.github.io/homepage/share/job-202469827000768.html) — eligibility 8th/10th
 - [JKSSB All India: Postponement of Medical examination of candidates for the post of Constable (Photographer), Home department](https://employmentexpress.github.io/homepage/share/job-57948554774658.html) — eligibility Graduate
 - [PAU Ludhiana: Admit Cards for appearing in the Qualifying Test of Punjabi Language for the post of Chowkidar advertised vide Advertisement No. 02/2026](https://employmentexpress.github.io/homepage/share/job-189435632723715.html) — eligibility Graduate
 - [JKSSB All India: Postponement and Rescheduling of OMR Based Written Examination for the post of Constable (Telecommunication), Home Department, advertised under Notification No. 15 of 2025 – reg](https://employmentexpress.github.io/homepage/share/job-67855639667845.html) — eligibility Graduate
@@ -97,7 +98,6 @@ Each link below opens one static page for a single government vacancy or notice.
 - [IOB All India: 9.13 Recruitment of Local Bank Officers - 2025-26- Reprint - Interview Call Letter](https://employmentexpress.github.io/homepage/share/job-113558998641957.html) — eligibility 8th/10th
 - [IOB All India: (Content: English | Format: PDF | View/Download | Size: 89.5 KB) 9.8 Recruitment of Local Bank Officers-2025-26-Download Local Language Proficiency Test (LPT) Call Letter](https://employmentexpress.github.io/homepage/share/job-270539924554020.html) — eligibility 8th/10th
 - [IOB All India: Online examination call letter](https://employmentexpress.github.io/homepage/share/job-254627378750353.html) — eligibility 8th/10th
-- [JKSSB All India: Notification for concerned candidates scheduled to appear at Exam Centre J-1522 for the Constable Executive (Home Department) examination to be held on 13.12.2026](https://employmentexpress.github.io/homepage/share/job-74896021789253.html) — eligibility Graduate
 - [IOB All India: Recruitment of Local Bank Officers-2025-26-Download Interview Call Letter for Non-LPT Candidates (View) (Content: English | Format: PDF | View/Download | Size: 76.6 KB)](https://employmentexpress.github.io/homepage/share/job-11465234450869.html) — eligibility 8th/10th
 
 ## Results and answer keys
@@ -180,4 +180,4 @@ EMPLOYMENT EXPRESS publishes free job alerts on:
 - [EMPLOYMENT EXPRESS homepage](https://employmentexpress.github.io/homepage/): the live alert board.
 - Notices are verified on each authority's own website (for example sssb.punjab.gov.in, psssb.punjab.gov.in, highcourtchd.gov.in, aiimsbathinda.edu.in, pgimer.edu.in, cup.edu.in, ssc.gov.in) before publication.
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
