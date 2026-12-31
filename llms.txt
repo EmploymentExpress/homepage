@@ -12,6 +12,7 @@ Each link below opens one static page for a single government vacancy or notice.
 
 ## Latest Punjab government jobs
 
+- [PAU Ludhiana: Postponement of Interview for the posts of Junior Field/Lab Helper - (Now scheduled to be held on 04.01.2027 at 11:00 AM) - Deptt. of Soil & Water Engg](https://employmentexpress.github.io/homepage/share/job-255539301306727.html) — eligibility Graduate
 - [GADVASU Ludhiana: Vacancy Notice for the three post of Animal Attendants on contract, Head, Department of Animal Nutrition, COVS, Guru Angad Dev Veterinary & Animal Sciences Unive](https://employmentexpress.github.io/homepage/share/job-181202550001619.html) — eligibility Diploma/ITI
 - [PAU Ludhiana: Post of Junior Field/Lab Helper (Last date for submission of application 13-01-2027 and appear for selection committee on 25-01-2027 at 11.30 AM) - Department of Soil Science](https://employmentexpress.github.io/homepage/share/job-90647355926318.html) — last date 13-01-2027; eligibility Graduate
 - [SSSC All India: Notice of Special Opportunity to remove the discrepancies relating to uploaded photographs, uploaded signatures and uploaded documents in the Online Application Forms for](https://employmentexpress.github.io/homepage/share/job-111626386995028.html) — eligibility Graduate
@@ -41,7 +42,6 @@ Each link below opens one static page for a single government vacancy or notice.
 - [PAU Ludhiana: Post of Teaching Assistant (Zoology) (Last date for submission of application 04-01-2027 by 03:00 PM and appear for selection committee on 07-01-2027 at 02.00 PM) - College of Basic Scs. & Hu](https://employmentexpress.github.io/homepage/share/job-19030505629623.html) — last date 04-01-2027; eligibility 8th/10th
 - [PAU Ludhiana: Post of Chowkidar advertised vide Advertisement No. 02/2026](https://employmentexpress.github.io/homepage/share/job-254756661786716.html) — eligibility Graduate
 - [PAU Ludhiana: Post of Young Professional I (Last date for submission of application 31-12-2026 and appear for screening of original documents on 05-01-2027 at 11.00 AM) - RRS Bathinda](https://employmentexpress.github.io/homepage/share/job-197759188738039.html) — 31 Posts; last date 31-12-2026; eligibility Graduate
-- [PAU Ludhiana: Post of Research Fellow (Last date for submission of application 31-12-2026 and appear for selection committee on 05-01-2027 at 03.00 PM) - RRS Bathinda](https://employmentexpress.github.io/homepage/share/job-58802982995424.html) — last date 31-12-2026; eligibility Graduate
 
 ## Latest Central and All-India government jobs
 
@@ -131,6 +131,8 @@ Each link below opens one static page for a single government vacancy or notice.
 
 ## Admissions and courses
 
+- [IIIT All India: Provisional Admission List of PhD Postdoctoral Fellowship CSE](https://employmentexpress.github.io/homepage/share/job-252389568672089.html) — eligibility Diploma/ITI
+- [IIIT All India: Provisional Admission List of PhD Postdoctoral Fellowship DSAI](https://employmentexpress.github.io/homepage/share/job-43562219841663.html) — eligibility Graduate
 - [IIIT All India: Provisional Admission List of PhD](https://employmentexpress.github.io/homepage/share/job-262434321649072.html) — eligibility Graduate
 - [IIIT All India: Provisional Admission List of PhD and M.Tech by Research](https://employmentexpress.github.io/homepage/share/job-184727791948896.html) — eligibility Graduate
 - [IIIT All India: Rolling Advertisement for Admission to M.Tech by Research](https://employmentexpress.github.io/homepage/share/job-156992758929252.html) — eligibility Graduate
@@ -181,4 +183,4 @@ EMPLOYMENT EXPRESS publishes free job alerts on:
 - [EMPLOYMENT EXPRESS homepage](https://employmentexpress.github.io/homepage/): the live alert board.
 - Notices are verified on each authority's own website (for example sssb.punjab.gov.in, psssb.punjab.gov.in, highcourtchd.gov.in, aiimsbathinda.edu.in, pgimer.edu.in, cup.edu.in, ssc.gov.in) before publication.
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
